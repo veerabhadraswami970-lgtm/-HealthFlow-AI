@@ -1,0 +1,22 @@
+# Portable Git
+git-portable/
+git-portable.exe
+
+# Node.js
+**/node_modules/
+**/dist/
+frontend/.env.local
+frontend/.env
+
+# Python
+**/venv/
+**/.venv/
+**/__pycache__/
+backend/.env
+*.pyc
+
+# IDEs and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
